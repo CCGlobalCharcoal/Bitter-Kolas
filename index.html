@@ -1,11 +1,183 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My Brochure</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Kolas – Premium Bitter Kola Export</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#fff; font-family:'Montserrat',sans-serif; color:#1a1a14; font-size:11px; width:210mm; min-height:297mm; }
+ 
+.topbar { background:#0A0A08; padding:10px 32px; display:flex; justify-content:space-between; align-items:center; }
+.topbar-logo { font-family:'Cormorant Garamond',serif; font-size:18px; font-weight:600; color:#C8973A; letter-spacing:1px; }
+.topbar-tag { font-size:8px; letter-spacing:3px; text-transform:uppercase; color:#555; }
+ 
+.hero { background:#141410; padding:24px 32px 18px; border-bottom:3px solid #C8973A; text-align:center; }
+.hero-eye { font-size:9px; letter-spacing:3px; text-transform:uppercase; color:#888; margin-bottom:8px; }
+.hero h1 { font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:400; color:#F8F3E8; margin-bottom:16px; }
+.hero h1 em { font-style:italic; color:#C8973A; }
+.stats { display:flex; justify-content:center; gap:0; border-top:1px solid #333; padding-top:12px; }
+.stat { flex:1; max-width:160px; padding:0 16px; border-right:1px solid #333; text-align:left; }
+.stat:last-child { border-right:none; }
+.stat-n { font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:600; color:#C8973A; line-height:1; }
+.stat-l { font-size:7px; letter-spacing:2px; text-transform:uppercase; color:#888; margin-top:3px; }
+ 
+.body { display:grid; grid-template-columns:1fr 1fr; }
+.col-l { padding:18px 14px 18px 32px; border-right:1px solid #e8e0d0; }
+.col-r { padding:18px 32px 18px 14px; }
+ 
+.eyebrow { font-size:7.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#C8973A; margin-bottom:4px; text-align:center; }
+.gold-rule { width:32px; height:1.5px; background:#C8973A; margin:0 auto 10px; }
+.body-p { font-size:9px; color:#555; line-height:1.75; margin-bottom:12px; }
+.divider { height:1px; background:#e8e0d0; margin:10px 0; }
+ 
+.blist { list-style:none; display:flex; flex-direction:column; gap:5px; }
+.blist li { display:flex; gap:8px; font-size:9px; color:#444; line-height:1.55; }
+.blist li::before { content:'\25C6'; color:#C8973A; font-size:6px; margin-top:3px; flex-shrink:0; }
+ 
+.pills { display:flex; flex-wrap:wrap; gap:4px; justify-content:center; margin-bottom:10px; }
+.pill { background:#f5efe4; border:1px solid #C8973A; color:#7a5a1e; font-size:7.5px; font-weight:700; padding:3px 8px; }
+.chip { background:#0A0A08; color:#F8F3E8; font-size:8px; font-weight:700; padding:4px 10px; }
+ 
+.price-table { width:100%; border-collapse:collapse; margin-bottom:5px; }
+.price-table th { background:#0A0A08; color:#C8973A; font-size:7.5px; letter-spacing:1px; text-transform:uppercase; padding:6px 8px; text-align:left; }
+.price-table td { padding:6px 8px; font-size:9px; color:#333; border-bottom:1px solid #f0e8d8; }
+.price-table tr:nth-child(2) td { background:#f5efe4; }
+.price { font-family:'Cormorant Garamond',serif; font-size:16px; font-weight:600; color:#C8973A; }
+.best { background:#C8973A; color:#fff; font-size:6.5px; font-weight:700; padding:1px 5px; margin-left:3px; vertical-align:middle; }
+ 
+.tbox { border-left:2px solid #C8973A; background:#faf7f2; padding:8px 10px; margin-bottom:6px; }
+.tbox-title { font-size:7.5px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#C8973A; margin-bottom:4px; }
+.tbox p { font-size:9px; color:#444; line-height:1.7; }
+ 
+.footer { background:#0A0A08; border-top:2px solid #C8973A; padding:12px 32px; display:grid; grid-template-columns:repeat(4,1fr); }
+.fc { border-right:1px solid #333; padding-right:12px; margin-right:12px; }
+.fc:last-child { border-right:none; }
+.fc-lbl { font-size:6.5px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#C8973A; margin-bottom:4px; }
+.fc-val { font-size:8px; color:#F8F3E8; font-weight:700; word-break:break-all; }
+ 
+@media print { body { width:210mm; } }
+</style>
 </head>
 <body>
-  <h1>My Brochure</h1>
-  <p><a href="brochure.pdf">Open the PDF brochure</a></p>
+ 
+<div class="topbar">
+  <div class="topbar-logo">Global Kolas</div>
+  <div class="topbar-tag">USA Registered &nbsp;·&nbsp; Apapa Port, Lagos, Nigeria &nbsp;·&nbsp; Export Operations 2026</div>
+</div>
+ 
+<div class="hero">
+  <div class="hero-eye">Garcinia Kola &nbsp;·&nbsp; Cleaned &amp; Sorted &nbsp;·&nbsp; Export Ready &nbsp;·&nbsp; FOB Lagos</div>
+  <h1>Premium <em>Bitter Kola</em> — Nigeria to the World.</h1>
+  <div class="stats">
+    <div class="stat"><div class="stat-n">$1.02B</div><div class="stat-l">Global Market by 2035</div></div>
+    <div class="stat"><div class="stat-n">5.1%</div><div class="stat-l">Annual Market Growth</div></div>
+    <div class="stat"><div class="stat-n">#1</div><div class="stat-l">Nigeria: World's Top Producer</div></div>
+    <div class="stat"><div class="stat-n">Apr–Jun</div><div class="stat-l">Peak Season — Available Now</div></div>
+  </div>
+</div>
+ 
+<div class="body">
+  <div class="col-l">
+ 
+    <div class="eyebrow">About the Product</div>
+    <div class="gold-rule"></div>
+    <p class="body-p">Garcinia kola (Bitter Kola) is a tropical seed from Nigeria's rainforests — prized in traditional medicine for centuries and now in global demand across pharmaceutical, cosmetic, and food &amp; beverage industries. FDA-recognized as safe for human consumption. Our product is cleaned, sorted, and fully export-ready, shipped from Apapa Port with all required documentation.</p>
+ 
+    <div class="divider"></div>
+    <div class="eyebrow">Key Benefits &amp; Properties</div>
+    <div class="gold-rule"></div>
+    <ul class="blist">
+      <li><strong>Antimicrobial &amp; antiviral</strong> — active against bacteria and viral pathogens</li>
+      <li><strong>Powerful antioxidant</strong> — kolaviron &amp; garcinol compounds, anti-inflammatory</li>
+      <li><strong>Natural caffeine + theobromine</strong> — ideal for energy drinks &amp; supplements</li>
+      <li><strong>Anti-aging skin compound</strong> — active dermocosmetic ingredient (2025 research)</li>
+      <li><strong>Liver &amp; digestive health</strong> — hepatoprotective, clinical research supported</li>
+      <li><strong>Aphrodisiac &amp; vitality</strong> — high demand in Gulf &amp; South Asian markets</li>
+    </ul>
+ 
+    <div class="divider"></div>
+    <div class="eyebrow">Industries We Serve</div>
+    <div class="gold-rule"></div>
+    <div class="pills">
+      <span class="pill">Pharmaceuticals</span>
+      <span class="pill">Cosmetics</span>
+      <span class="pill">Food &amp; Beverage</span>
+      <span class="pill">Nutraceuticals</span>
+      <span class="pill">Craft Brewing</span>
+      <span class="pill">Diaspora Retail</span>
+      <span class="pill">Wellness</span>
+    </div>
+ 
+    <div class="divider"></div>
+    <div class="eyebrow">Target Export Markets</div>
+    <div class="gold-rule"></div>
+    <div class="pills">
+      <span class="chip">UAE &amp; Gulf</span>
+      <span class="chip">India</span>
+      <span class="chip">China</span>
+      <span class="chip">Netherlands</span>
+      <span class="chip">UK</span>
+      <span class="chip">Germany</span>
+      <span class="chip">USA</span>
+    </div>
+ 
+  </div>
+ 
+  <div class="col-r">
+ 
+    <div class="eyebrow">Pricing — FOB Lagos (Apapa Port) · 2026</div>
+    <div class="gold-rule"></div>
+    <table class="price-table">
+      <thead>
+        <tr><th>Order Tier</th><th>Min. Qty</th><th>Price/kg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Trial / Sample</td><td>100 kg</td><td><span class="price">$20</span></td></tr>
+        <tr><td><strong>Standard Bulk</strong><span class="best">BEST VALUE</span></td><td>500 kg</td><td><span class="price">$17</span></td></tr>
+        <tr><td>Volume / Container</td><td>1,000 kg+</td><td><span class="price">$15</span></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:8px; color:#999; margin-bottom:12px;">All prices FOB Lagos. CIF available on request. Prices subject to confirmation at time of order.</p>
+ 
+    <div class="divider"></div>
+    <div class="eyebrow">Commercial Terms</div>
+    <div class="gold-rule"></div>
+ 
+    <div class="tbox">
+      <div class="tbox-title">Payment</div>
+      <p>&#8594; 70% deposit to confirm · 30% balance before shipment<br>&#8594; Wire transfer (T/T) · Pro-forma invoice provided first</p>
+    </div>
+ 
+    <div class="tbox">
+      <div class="tbox-title">Shipping</div>
+      <p>&#8594; Primary: FOB Lagos (Apapa Port)<br>&#8594; CIF on request · Lead time: 7–14 days from payment</p>
+    </div>
+ 
+    <div class="tbox">
+      <div class="tbox-title">Product Specs</div>
+      <p>&#8594; Species: Garcinia kola · Origin: Nigeria · Whole seed, cleaned &amp; sorted<br>&#8594; Moisture ≤10% · Export grade · 50 kg woven PP bags<br>&#8594; HS Code: 080270 · Phytosanitary cert &amp; Certificate of Origin included</p>
+    </div>
+ 
+    <div class="divider"></div>
+    <div class="eyebrow">Why Global Kolas</div>
+    <div class="gold-rule"></div>
+    <ul class="blist">
+      <li>USA registered company · Nigeria export operations at Apapa Port</li>
+      <li>Direct farm sourcing — cleaned, sorted, export-ready at origin</li>
+      <li>2026 harvest season — product available now for immediate orders</li>
+    </ul>
+ 
+  </div>
+</div>
+ 
+<div class="footer">
+  <div class="fc"><div class="fc-lbl">Email</div><div class="fc-val">globalkolas@globalkolas.ccglobalcharcoal.online</div></div>
+  <div class="fc"><div class="fc-lbl">WhatsApp</div><div class="fc-val">+1 252-604-0099</div></div>
+  <div class="fc"><div class="fc-lbl">Phone</div><div class="fc-val">+1 252-640-0099</div></div>
+  <div class="fc"><div class="fc-lbl">Phone (Alt)</div><div class="fc-val">+1 910-304-2692</div></div>
+</div>
+ 
 </body>
 </html>
